@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-23T17:59:49Z",
+  "generated_at": "2026-12-15T02:06:13.249942Z",
   "generator": {
     "tool": "progenitor",
     "version": "progenitor-0.14"
@@ -7,19 +7,19 @@
   "specs": {
     "jira": {
       "source_file": "specs/jira-v3-partial.json",
-      "source_sha256": "a7033c18ccedc2fe51cc784a037753438952932d0d241f331a2d94f33f1d3263",
+      "source_sha256": "b75cc7aee3bf8233739e9234364ed10702bdda18eee2e84457dc44c56f852ced",
       "upstream_source_file": "specs/jira-v3.json",
       "upstream_url": "https://dac-static.atlassian.com/cloud/jira/platform/swagger-v3.v3.json",
-      "upstream_sha256": "ae048ce3f43809abb18e96523e22c8adb67b6f720bfc4bf4c59594822c3cb325",
+      "upstream_sha256": "1b096ebdfd17fffde4a81546906c45d7809ce621ad8b74ea874dc38b615eccf7",
       "partial_spec_script": "scripts/jira-v3-partial-spec.js",
       "description": "Jira REST API v3 (partial, filtered to used endpoints)"
     },
     "confluence": {
       "source_file": "specs/confluence-v2-partial.json",
-      "source_sha256": "9ef71fc682b1e1e9afd48c783cff4e91dfc3432efa91190aad6632abb321ce3e",
+      "source_sha256": "44ba3154b3e481c7959c940dc546a256cafbb9cf5ee5877f6a860dded6c1a074",
       "upstream_source_file": "specs/confluence-v2.json",
       "upstream_url": "https://dac-static.atlassian.com/cloud/confluence/openapi-v2.v3.json",
-      "upstream_sha256": "246e0eec8f432eae39c32250a0ca1a32b233c166f86a80ff1de4dac7f92b9380",
+      "upstream_sha256": "3955b88ad4e11bedb3c1bbdc366ffd3d274a1f1a4937c1aa32831b13dbfe1319",
       "description": "Confluence REST API v2 (partial, filtered to used endpoints)",
       "partial_spec_script": "scripts/confluence-v2-partial-spec.js"
     },
@@ -28,7 +28,7 @@
       "source_sha256": "a78278f5e5e2da0cdb0adfcf6862ae0942a97bff458b308ab1fe64ec90074ec1",
       "upstream_source_file": "specs/confluence-v1.json",
       "upstream_url": "https://dac-static.atlassian.com/cloud/confluence/swagger.v3.json",
-      "upstream_sha256": "6c66a606fa7535268512f07f599fe1e3f9de2ba0b1da7eb6ead405509875577e",
+      "upstream_sha256": "ace450fe400ca3939e8d72d250f59a13f6021b77a492ba575b472c2068c61aa5",
       "partial_spec_script": "scripts/confluence-v1-partial-spec.js",
       "description": "Confluence REST API v1 (partial, filtered and patched)"
     }
